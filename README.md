@@ -1,3 +1,5 @@
+
+
 <p align="center"><picture>
 <img alt="Choosejourney" src="https://yanick.oss-cn-beijing.aliyuncs.com/img/README-2024-11-02-06-36-46.png">
 </picture>
@@ -49,7 +51,7 @@ For example, in fine arts, there are painting techniques, styles, and schools of
   </a>
 </p>
 
-2. Right-click the AI icon in the browser sidebar plugin view, then enter the obtained API key and translation key into the plugin and save.
+2. Right-click the settings icon in the browser sidebar plugin view, then enter the obtained API key and translation key into the plugin and save.
 
 3. Get started 🎉!
 
